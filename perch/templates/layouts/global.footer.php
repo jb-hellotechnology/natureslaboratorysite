@@ -25,10 +25,8 @@
 				<div class="flow">
 					<p><strong>Follow Us</strong></p>
 					<ul>
-<!--
-						<li><a href="#"><i class="fab fa-facebook"></i></a></li>
-						<li><a href="#"><i class="fab fa-twitter"></i></a></li>
--->
+						<li><a href="https://www.facebook.com/natureslaboratoryltd"><i class="fab fa-facebook fa-2xl"></i></a></li>
+						<li><a href="https://www.instagram.com/natureslaboratoryuk/"><i class="fab fa-instagram fa-2xl"></i></a></li>
 						<li><a href="https://www.linkedin.com/company/natures-laboratory/"><i class="fab fa-linkedin fa-2xl"></i></a></li>
 					</ul>
 				</div>

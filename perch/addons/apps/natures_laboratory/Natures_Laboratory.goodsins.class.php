@@ -65,7 +65,7 @@ class Natures_Laboratory_Goods_Ins extends PerchAPI_Factory
 	
 	public function getBatchData($batch){
 		
-		$sql = 'SELECT * FROM perch3_natures_laboratory_goods_in WHERE ourBatch='.$batch;
+		$sql = 'SELECT * FROM perch3_natures_laboratory_goods_in WHERE ourBatch='.$this->db->pdb((string)$batch);
 		$data = $this->db->get_row($sql);
 		return $data;
 		

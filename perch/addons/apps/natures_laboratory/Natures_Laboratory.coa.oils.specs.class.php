@@ -12,7 +12,7 @@ class Natures_Laboratory_COA_Oils_Specs extends PerchAPI_Factory
 	
 	public function getSpec($code){
 		
-		$sql = 'SELECT * FROM perch3_natures_laboratory_coa_oils_spec WHERE productCode="'.$code.'"';
+		$sql = 'SELECT * FROM perch3_natures_laboratory_coa_oils_spec WHERE productCode='.$this->db->pdb((string)$code);
 		$data = $this->db->get_row($sql);
 		$json = json_encode($data);
 		return $json;
@@ -21,7 +21,7 @@ class Natures_Laboratory_COA_Oils_Specs extends PerchAPI_Factory
 	
 	public function byCode($code){
 		
-		$sql = 'SELECT * FROM perch3_natures_laboratory_coa_oils_spec WHERE productCode="'.$code.'"';
+		$sql = 'SELECT * FROM perch3_natures_laboratory_coa_oils_spec WHERE productCode='.$this->db->pdb((string)$code);
 		$data = $this->db->get_row($sql);
 		return $data;
 		

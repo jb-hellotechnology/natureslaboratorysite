@@ -22,6 +22,14 @@
 	include('Natures_Laboratory.coa.products.specs.class.php');
 	include('Natures_Laboratory.coa.products.class.php');
 	include('Natures_Laboratory.coas.products.class.php');
+	include('Natures_Laboratory.coa.oils.spec.class.php');
+	include('Natures_Laboratory.coa.oils.specs.class.php');
+	include('Natures_Laboratory.coa.oils.class.php');
+	include('Natures_Laboratory.coas.oils.class.php');
+	include('Natures_Laboratory.coa.capsules.spec.class.php');
+	include('Natures_Laboratory.coa.capsules.specs.class.php');
+	include('Natures_Laboratory.coa.capsules.class.php');
+	include('Natures_Laboratory.coas.capsules.class.php');
 	include('Natures_Laboratory.goodsin.class.php');
 	include('Natures_Laboratory.goodsins.class.php');
 	include('Natures_Laboratory.shopify.class.php');
@@ -145,40 +153,83 @@
 		
 	}
 	
+	// Looks for a batch number in each kind of certificate. Herbs are checked first.
+	// Returns the type and the COA record, or null.
+	function natlab_find_coa($batch){
+		
+		$batch = trim((string)$batch);
+		if($batch==='') return null;
+		
+		$types = array(
+			'herbs' => 'Natures_Laboratory_COAs',
+			'products' => 'Natures_Laboratory_COA_Products',
+			'oils' => 'Natures_Laboratory_COA_Oils',
+			'capsules' => 'Natures_Laboratory_COA_Capsules',
+		);
+		
+		foreach($types as $type=>$class){
+			$COAs = new $class();
+			$row = $COAs->byBatch($batch);
+			if($row) return array($type, $COAs, $row);
+		}
+		
+		return null;
+		
+	}
+	
 	function coaExists($batch){
 		
-		$NaturesLaboratoryCOA = new Natures_Laboratory_COAs();
-		$coaDetails = $NaturesLaboratoryCOA->byBatch($batch);
-		
-		if($coaDetails['ourBatch']<>''){
-			echo true;
-		}else{
-			echo false;
-		}
+		echo natlab_find_coa($batch) ? true : false;
 		
 	}
 	
 	function getCOA($batch){
 		
-		$NaturesLaboratoryCOA = new Natures_Laboratory_COAs();
-		$NaturesLaboratoryCOASpec = new Natures_Laboratory_COA_Specs();
-		$NaturesLaboratoryGoodsIn = new Natures_Laboratory_Goods_Ins();
-		
-		$coa = $NaturesLaboratoryCOA->byBatch($batch);
-		if(!$coa){
+		$found = natlab_find_coa($batch);
+		if(!$found){
 			http_response_code(404);
 			echo 'No certificate of analysis was found for that batch number.';
 			return;
 		}
+		list($type, $COAs, $row) = $found;
 		
-		$details = $NaturesLaboratoryCOA->find($coa['natures_laboratory_coaID'],true)->to_array();
-		$specDetails = $NaturesLaboratoryCOASpec->byCode($details['productCode']);
-		$goods = $NaturesLaboratoryGoodsIn->getBatchData($details['ourBatch']);
+		$keys = array(
+			'herbs' => 'natures_laboratory_coaID',
+			'products' => 'natures_laboratory_coa_productID',
+			'oils' => 'natures_laboratory_coa_oilsID',
+			'capsules' => 'natures_laboratory_coa_capsuleID',
+		);
+		$details = $COAs->find($row[$keys[$type]],true)->to_array();
 		
-		require_once __DIR__.'/Natures_Laboratory.coa.pdf.php';
+		if($type=='herbs'){
+			$Specs = new Natures_Laboratory_COA_Specs();
+			$specDetails = $Specs->byCode($details['productCode']);
+			$GoodsIn = new Natures_Laboratory_Goods_Ins();
+			require_once __DIR__.'/Natures_Laboratory.coa.pdf.php';
+			$pdf = natlab_coa_pdf($details, $specDetails, $GoodsIn->getBatchData($details['ourBatch']));
+			$name = $specDetails['commonName'];
+		}elseif($type=='products'){
+			$Specs = new Natures_Laboratory_COA_Products_Specs();
+			$specDetails = $Specs->byCode($details['spec']);
+			require_once __DIR__.'/Natures_Laboratory.coa.products.pdf.php';
+			$pdf = natlab_coa_products_pdf($details, $specDetails);
+			$name = $specDetails['commonName'];
+		}elseif($type=='oils'){
+			$Specs = new Natures_Laboratory_COA_Oils_Specs();
+			$specDetails = $Specs->byCode($details['spec']);
+			require_once __DIR__.'/Natures_Laboratory.coa.oils.pdf.php';
+			$pdf = natlab_coa_oils_pdf($details, $specDetails);
+			$name = $specDetails['commonName'];
+		}else{
+			$Specs = new Natures_Laboratory_COA_Capsules_Specs();
+			$specDetails = $Specs->byCode($details['spec']);
+			require_once __DIR__.'/Natures_Laboratory.coa.capsules.pdf.php';
+			$pdf = natlab_coa_capsules_pdf($details, $specDetails, new Natures_Laboratory_COA_Specs());
+			// Perch names capsule certificates by batch number.
+			$name = $details['ourBatch'];
+		}
 		
-		$pdf = natlab_coa_pdf($details, $specDetails, $goods);
-		$pdf->Output('D',"Natures Laboratory COA - $specDetails[commonName].pdf");
+		$pdf->Output('D',"Natures Laboratory COA - $name.pdf");
 		exit();
 		
 	}

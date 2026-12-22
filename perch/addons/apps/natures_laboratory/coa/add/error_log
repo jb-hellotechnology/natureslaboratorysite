@@ -1,0 +1,17 @@
+[15-Jun-2021 11:34:13 UTC] PHP Fatal error:  Uncaught Error: Class 'Natures_Laboratory_Goods_Ins' not found in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.pre.php:2
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa/add/index.php(31): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.pre.php on line 2
+[16-Jun-2021 08:34:29 UTC] PHP Notice:  Undefined index: box1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 86
+[16-Jun-2021 08:34:29 UTC] PHP Notice:  Undefined index: box2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 87
+[16-Jun-2021 08:34:29 UTC] PHP Notice:  Undefined index: box3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 88
+[16-Jun-2021 08:34:29 UTC] PHP Notice:  Undefined index: box4 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 89
+[16-Jun-2021 08:34:51 UTC] PHP Notice:  Undefined index: box1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 86
+[16-Jun-2021 08:34:51 UTC] PHP Notice:  Undefined index: box2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 87
+[16-Jun-2021 08:34:51 UTC] PHP Notice:  Undefined index: box3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 88
+[16-Jun-2021 08:34:51 UTC] PHP Notice:  Undefined index: box4 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 89
+[16-Jun-2021 08:35:32 UTC] PHP Notice:  Undefined index: box1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 86
+[16-Jun-2021 08:35:32 UTC] PHP Notice:  Undefined index: box2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 87
+[16-Jun-2021 08:35:32 UTC] PHP Notice:  Undefined index: box3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 88
+[16-Jun-2021 08:35:32 UTC] PHP Notice:  Undefined index: box4 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/add/index.post.php on line 89

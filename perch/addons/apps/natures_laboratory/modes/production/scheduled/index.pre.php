@@ -98,7 +98,9 @@
 		imagettftext($im, 24, 0, 730, 850, $green, $fontLight, "$data[datePressed]");
 		
 		$dateParts = explode("-", $data['datePressed']);
-		$year = $dateParts[0]+3;
+		// Tinctures (2) and organic tinctures (18) keep for 5 years, everything else 3.
+		$shelfLife = in_array($product['STOCK_CAT'], array('2','18')) ? 5 : 3;
+		$year = $dateParts[0]+$shelfLife;
 		$bbe = "$year-$dateParts[1]-$dateParts[2]";
 		
 		imagettftext($im, 20, 0, 990, 790, $green, $fontHeavy, "BBE");

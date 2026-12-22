@@ -1,4 +1,6 @@
  <?php
+    require_once __DIR__.'/../../../Natures_Laboratory.users.php';
+
     echo $HTML->side_panel_start();
     
     echo $HTML->side_panel_end();
@@ -38,14 +40,9 @@
 		
 		echo $Form->date_field("dueBy","Due By",$details['dueBy']);
 		
-		$createdBy[] = array('label'=>"Shankar", 'value'=>'Shankar');
-		$createdBy[] = array('label'=>"James", 'value'=>'James');
-		$createdBy[] = array('label'=>"Lucy", 'value'=>'Lucy');
-		$createdBy[] = array('label'=>"Tom", 'value'=>'Tom');
-		echo $Form->select_field('createdBy','Created By',$createdBy,$details['createdBy']);
+		echo $Form->select_field('createdBy','Created By',natlab_user_options($details['createdBy']),$details['createdBy']);
 		
-		$assignedTo[] = array('label'=>"Jack", 'value'=>'Jack');
-		echo $Form->select_field('assignedTo','Assigned To',$assignedTo,$details['assignedTo']);
+		echo $Form->select_field('assignedTo','Assigned To',natlab_user_options($details['assignedTo']),$details['assignedTo']);
 		
 		$status[] = array('label'=>"Pending", 'value'=>'Pending');
 		$status[] = array('label'=>"Active", 'value'=>'Active');

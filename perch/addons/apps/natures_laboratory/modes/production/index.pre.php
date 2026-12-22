@@ -13,6 +13,9 @@
     $tinctures = array();
     $tinctures = $NaturesLaboratoryProduction->getShortfall(2);
     
+    $organics = array();
+    $organics = $NaturesLaboratoryProduction->getShortfall(18);
+    
     $fluids = array();
     $fluids = $NaturesLaboratoryProduction->getShortfall(4);
     

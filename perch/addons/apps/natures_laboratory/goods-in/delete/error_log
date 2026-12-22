@@ -1,0 +1,12 @@
+[20-Mar-2023 12:32:54 UTC] PHP Warning:  rmdir(../pngs/3939): No such file or directory in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php on line 21
+[21-Mar-2023 10:57:27 UTC] PHP Warning:  rmdir(../pngs/3936): No such file or directory in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php on line 21
+[08-Sep-2026 14:22:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function delete() on bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php:18
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/goods-in/delete/index.php(31): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php on line 18
+[08-Sep-2026 14:22:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function delete() on bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php:18
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/goods-in/delete/index.php(31): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/delete/index.pre.php on line 18

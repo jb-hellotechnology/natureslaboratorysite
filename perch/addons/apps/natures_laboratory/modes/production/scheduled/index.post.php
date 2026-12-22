@@ -1,4 +1,6 @@
  <?php
+    require_once __DIR__.'/../../../Natures_Laboratory.users.php';
+
     echo $HTML->side_panel_start();
     
     echo $HTML->side_panel_end();
@@ -99,15 +101,6 @@
 	        $weekToday = date("M-d-Y", mktime(0, 0, 0, date('m'), date('d')+7, date('Y')));
 	        echo $Form->date_field("datePressed","Date Due To Complete",$weekToday);
 	        
-	        $names[] = array('label'=>'Please Select', 'value'=>'');
-			$names[] = array('label'=>'Alan', 'value'=>'Alan');
-			$names[] = array('label'=>'Andy', 'value'=>'Andy');
-			$names[] = array('label'=>'Ash', 'value'=>'Ash');
-			$names[] = array('label'=>'Chris', 'value'=>'Chris');
-			$names[] = array('label'=>'Sean', 'value'=>'Sean');
-			$names[] = array('label'=>'Shankar', 'value'=>'Shankar');
-			$names[] = array('label'=>'Tom', 'value'=>'Tom');
-			$names[] = array('label'=>'Bhagyashree', 'value'=>'Bhagyashree');
 	        
 	        $alphas[] = array('label'=>'Please Select', 'value'=>'');
 			$alphas[] = array('label'=>'A', 'value'=>'A');
@@ -152,7 +145,7 @@
 			echo $Form->select_field("barrel4","Barrel #4 (if Applicable)",$alphas,'');
 			echo $Form->select_field("barrel5","Barrel #5 (if Applicable)",$alphas,'');
 			
-			echo $Form->select_field("producedBy","Produced By",$names,'');
+			echo $Form->select_field("producedBy","Produced By",natlab_user_options(),'');
 			
 			echo $Form->submit_field('btnSubmit', 'Into Production', $API->app_path());
 			

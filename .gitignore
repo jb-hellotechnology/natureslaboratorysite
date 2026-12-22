@@ -1,47 +1,23 @@
-*
+# Ignore everything, then allow only:
+#   perch/addons/apps/natures_laboratory/
+#   perch/templates/
+# Git can't re-include anything inside an ignored folder, so each parent is
+# opened up in turn and its other contents are ignored again.
 
-!docs
-!docs/**
+/*
+!/.gitignore
+# cPanel needs this in the repository to deploy
+!/.cpanel.yml
 
-!assets
-!assets/**
+!/perch/
+/perch/*
+!/perch/templates/
 
-# To include a subdirectory (perch/templates/) the parent directory needs 'unignoring'
-# first. The first line unignores the perch directory, then the next ignores everything within 
-# that directory. The third line then unignores the templates directory, and the following
-# unignores the contents of that directory.
+!/perch/addons/
+/perch/addons/*
+!/perch/addons/apps/
+/perch/addons/apps/*
+!/perch/addons/apps/natures_laboratory/
 
-!perch 
-
-perch/*
-
-!perch/templates/
-!perch/templates/**
-!perch/addons/
-!perch/addons/**
-!perch/addons/apps/
-!perch/addons/apps/**
-!perch/addons/apps/natures_laboratory/
-!perch/addons/apps/natures_laboratory/**
-!twilio-php-main/
-!twilio-php-main/**
-
-!.gitignore
-
-# Include cPanel GitHub config
-!.cpanel.yml
-
-# Include .htaccess
-!.htaccess
-
-!src
-!src/**
-
-!offers
-!offers/**
-
-!find-us
-!find-us/**
-
-!perch/addons/apps/natures_laboratory/assets/images/
-!perch/addons/apps/natures_laboratory/assets/images/**
+# macOS clutter, including inside the allowed folders
+.DS_Store

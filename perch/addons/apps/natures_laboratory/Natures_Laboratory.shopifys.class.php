@@ -27,12 +27,121 @@ class Natures_Laboratory_Shopifys extends PerchAPI_Factory
 		return date("F d Y H:i:s", mktime($timeParts[0], $timeParts[1], $timeParts[2], $dateParts[1], $dateParts[2], $dateParts[0]));
 	}
 	
+	public function importStock_bk(){
+		
+		$filename = '../../../../../sagedata/stock.csv';
+		$rowCount = 0;
+		
+		// Open the file for reading
+		$file = fopen($filename, 'r');
+		
+		if ($file) {
+			// Loop through each line in the file
+			while (($line = fgetcsv($file)) !== false) {
+				// Increment the row count for each line
+				$rowCount++;
+				$sql = 'UPDATE perch3_natureslaboratory_stock SET QTY_IN_STOCK='.$line[6].' WHERE STOCK_CODE="'.$line[0].'"';
+				$this->db->execute($sql);
+			}
+		
+			// Close the file
+			fclose($file);
+			
+		}
+		
+		
+	}
+	
 	public function importStock(){
+	
+		set_time_limit(0);          // belt and braces while importing
+		ini_set('memory_limit', '256M');
+	
+		$filename = '../sagedata/perchstock.csv';
+	
+		echo 'Importing stock...<br />';
+	
+		// --- Read the CSV once, streaming, into an array of rows ---
+		$file = fopen($filename, 'r');
+		if (!$file) {
+			echo "Error opening file: $filename<br />";
+			return;
+		}
+	
+		$csvRows = [];
+		fgetcsv($file); // skip header row
+		while (($data = fgetcsv($file)) !== false) {
+			$csvRows[] = $data;
+		}
+		fclose($file);
+	
+		$rowCount = count($csvRows);
+	
+		// --- Safety guard: don't wipe stock if the CSV looks wrong ---
+		if ($rowCount < 4000) {
+			echo "Only $rowCount rows in CSV - aborting import.<br />";
+			return;
+		}
+	
+		// --- Snapshot current stock into _stock_prev ---
+		echo "Truncating _stock_prev<br />";
+		$this->db->execute('TRUNCATE TABLE perch3_natureslaboratory_stock_prev');
+	
+		echo "Copying _stock into _stock_prev<br />";
+		$this->db->execute('INSERT INTO perch3_natureslaboratory_stock_prev SELECT * FROM perch3_natureslaboratory_stock');
+	
+		// --- Reload _stock from the CSV in batches ---
+		echo "Truncating _stock<br />";
+		$this->db->execute('TRUNCATE TABLE perch3_natureslaboratory_stock');
+	
+		$columns = "(STOCK_CODE, DESCRIPTION, UNIT_OF_SALE, NOMINAL_CODE, PURCHASE_REF, SUPPLIER_PART_NUMBER, LOCATION, COMMODITY_CODE, SALES_PRICE, WEB_DESCRIPTION, WEB_DETAILS, WEB_CATEGORY_1, WEB_CATEGORY_2, WEB_CATEGORY_3, WEB_IMAGE_FILE, WEB_PUBLISH, WEB_SPECIAL, INTRASTAT_COMM_CODE, INTRASTAT_IMPORT_DUTY_CODE, SUPP_UNIT_QTY, IGNORE_STK_LVL_FLAG, DEPT_NUMBER, DEPT_NAME, TAX_CODE, ASSEMBLY_LEVEL, LINK_LEVEL, STOCK_CAT, STOCK_CAT_NAME, STOCK_TAKE_DATE, LAST_PURCHASE_PRICE, LAST_DISC_PURCHASE_PRICE, AVERAGE_COST_PRICE, QTY_IN_STOCK, QTY_ON_ORDER, QTY_ALLOCATED, QTY_LAST_ORDER, QTY_REORDER, QTY_REORDER_LEVEL, QTY_LAST_STOCK_TAKE, QTY_MAKEUP, LAST_SALE_DATE, LAST_PURCHASE_DATE, UNIT_WEIGHT, HAS_NO_COMPONENT, HAS_BOM, BARCODE, COMPONENT_CODE_1, COMPONENT_CODE_2, COMPONENT_CODE_3, COMPONENT_CODE_4, COMPONENT_CODE_5, COMPONENT_CODE_6, COMPONENT_CODE_7, COMPONENT_CODE_8, COMPONENT_CODE_9, COMPONENT_CODE_10, COMPONENT_CODE_11, COMPONENT_CODE_12, COMPONENT_CODE_13, COMPONENT_CODE_14, COMPONENT_CODE_15, COMPONENT_CODE_16, COMPONENT_CODE_17, COMPONENT_CODE_18, COMPONENT_CODE_19, COMPONENT_CODE_20, COMPONENT_CODE_21, COMPONENT_CODE_22, COMPONENT_CODE_23, COMPONENT_CODE_24, COMPONENT_CODE_25, COMPONENT_CODE_26, COMPONENT_CODE_27, COMPONENT_CODE_28, COMPONENT_CODE_29, COMPONENT_CODE_30, COMPONENT_CODE_31, COMPONENT_CODE_32, COMPONENT_CODE_33, COMPONENT_CODE_34, COMPONENT_CODE_35, COMPONENT_CODE_36, COMPONENT_CODE_37, COMPONENT_CODE_38, COMPONENT_CODE_39, COMPONENT_CODE_40, COMPONENT_CODE_41, COMPONENT_CODE_42, COMPONENT_CODE_43, COMPONENT_CODE_44, COMPONENT_CODE_45, COMPONENT_CODE_46, COMPONENT_CODE_47, COMPONENT_CODE_48, COMPONENT_CODE_49, COMPONENT_CODE_50, COMPONENT_QTY_1, COMPONENT_QTY_2, COMPONENT_QTY_3, COMPONENT_QTY_4, COMPONENT_QTY_5, COMPONENT_QTY_6, COMPONENT_QTY_7, COMPONENT_QTY_8, COMPONENT_QTY_9, COMPONENT_QTY_10, COMPONENT_QTY_11, COMPONENT_QTY_12, COMPONENT_QTY_13, COMPONENT_QTY_14, COMPONENT_QTY_15, COMPONENT_QTY_16, COMPONENT_QTY_17, COMPONENT_QTY_18, COMPONENT_QTY_19, COMPONENT_QTY_20, COMPONENT_QTY_21, COMPONENT_QTY_22, COMPONENT_QTY_23, COMPONENT_QTY_24, COMPONENT_QTY_25, COMPONENT_QTY_26, COMPONENT_QTY_27, COMPONENT_QTY_28, COMPONENT_QTY_29, COMPONENT_QTY_30, COMPONENT_QTY_31, COMPONENT_QTY_32, COMPONENT_QTY_33, COMPONENT_QTY_34, COMPONENT_QTY_35, COMPONENT_QTY_36, COMPONENT_QTY_37, COMPONENT_QTY_38, COMPONENT_QTY_39, COMPONENT_QTY_40, COMPONENT_QTY_41, COMPONENT_QTY_42, COMPONENT_QTY_43, COMPONENT_QTY_44, COMPONENT_QTY_45, COMPONENT_QTY_46, COMPONENT_QTY_47, COMPONENT_QTY_48, COMPONENT_QTY_49, COMPONENT_QTY_50, QTY_SOLD_BF, QTY_SOLD_MTH1, QTY_SOLD_MTH2, QTY_SOLD_MTH3, QTY_SOLD_MTH4, QTY_SOLD_MTH5, QTY_SOLD_MTH6, QTY_SOLD_MTH7, QTY_SOLD_MTH8, QTY_SOLD_MTH9, QTY_SOLD_MTH10, QTY_SOLD_MTH11, QTY_SOLD_MTH12, QTY_SOLD_FUTURE, SALES_BF, SALES_MTH1, SALES_MTH2, SALES_MTH3, SALES_MTH4, SALES_MTH5, SALES_MTH6, SALES_MTH7, SALES_MTH8, SALES_MTH9, SALES_MTH10, SALES_MTH11, SALES_MTH12, SALES_FUTURE, COST_BF, COST_MTH1, COST_MTH2, COST_MTH3, COST_MTH4, COST_MTH5, COST_MTH6, COST_MTH7, COST_MTH8, COST_MTH9, COST_MTH10, COST_MTH11, COST_MTH12, COST_FUTURE, THIS_RECORD, BUDGET_QTY_SOLD_BF, BUDGET_QTY_SOLD_MTH1, BUDGET_QTY_SOLD_MTH2, BUDGET_QTY_SOLD_MTH3, BUDGET_QTY_SOLD_MTH4, BUDGET_QTY_SOLD_MTH5, BUDGET_QTY_SOLD_MTH6, BUDGET_QTY_SOLD_MTH7, BUDGET_QTY_SOLD_MTH8, BUDGET_QTY_SOLD_MTH9, BUDGET_QTY_SOLD_MTH10, BUDGET_QTY_SOLD_MTH11, BUDGET_QTY_SOLD_MTH12, BUDGET_QTY_SOLD_FUTURE, BUDGET_SALES_BF, BUDGET_SALES_MTH1, BUDGET_SALES_MTH2, BUDGET_SALES_MTH3, BUDGET_SALES_MTH4, BUDGET_SALES_MTH5, BUDGET_SALES_MTH6, BUDGET_SALES_MTH7, BUDGET_SALES_MTH8, BUDGET_SALES_MTH9, BUDGET_SALES_MTH10, BUDGET_SALES_MTH11, BUDGET_SALES_MTH12, BUDGET_SALES_FUTURE, PRIOR_YR_QTY_SOLD_BF, PRIOR_YR_QTY_SOLD_MTH1, PRIOR_YR_QTY_SOLD_MTH2, PRIOR_YR_QTY_SOLD_MTH3, PRIOR_YR_QTY_SOLD_MTH4, PRIOR_YR_QTY_SOLD_MTH5, PRIOR_YR_QTY_SOLD_MTH6, PRIOR_YR_QTY_SOLD_MTH7, PRIOR_YR_QTY_SOLD_MTH8, PRIOR_YR_QTY_SOLD_MTH9, PRIOR_YR_QTY_SOLD_MTH10, PRIOR_YR_QTY_SOLD_MTH11, PRIOR_YR_QTY_SOLD_MTH12, PRIOR_YR_QTY_SOLD_FUTURE, PRIOR_YR_SALES_BF, PRIOR_YR_SALES_MTH1, PRIOR_YR_SALES_MTH2, PRIOR_YR_SALES_MTH3, PRIOR_YR_SALES_MTH4, PRIOR_YR_SALES_MTH5, PRIOR_YR_SALES_MTH6, PRIOR_YR_SALES_MTH7, PRIOR_YR_SALES_MTH8, PRIOR_YR_SALES_MTH9, PRIOR_YR_SALES_MTH10, PRIOR_YR_SALES_MTH11, PRIOR_YR_SALES_MTH12, PRIOR_YR_SALES_FUTURE, PRIOR_YR_COST_BF, PRIOR_YR_COST_MTH1, PRIOR_YR_COST_MTH2, PRIOR_YR_COST_MTH3, PRIOR_YR_COST_MTH4, PRIOR_YR_COST_MTH5, PRIOR_YR_COST_MTH6, PRIOR_YR_COST_MTH7, PRIOR_YR_COST_MTH8, PRIOR_YR_COST_MTH9, PRIOR_YR_COST_MTH10, PRIOR_YR_COST_MTH11, PRIOR_YR_COST_MTH12, PRIOR_YR_COST_FUTURE, DISC_A_LEVEL_1_QTY, DISC_A_LEVEL_2_QTY, DISC_A_LEVEL_3_QTY, DISC_A_LEVEL_4_QTY, DISC_A_LEVEL_5_QTY, DISC_A_LEVEL_6_QTY, DISC_A_LEVEL_7_QTY, DISC_A_LEVEL_8_QTY, DISC_A_LEVEL_9_QTY, DISC_A_LEVEL_10_QTY, DISC_A_LEVEL_1_RATE, DISC_A_LEVEL_2_RATE, DISC_A_LEVEL_3_RATE, DISC_A_LEVEL_4_RATE, DISC_A_LEVEL_5_RATE, DISC_A_LEVEL_6_RATE, DISC_A_LEVEL_7_RATE, DISC_A_LEVEL_8_RATE, DISC_A_LEVEL_9_RATE, DISC_A_LEVEL_10_RATE, DISC_B_LEVEL_1_QTY, DISC_B_LEVEL_2_QTY, DISC_B_LEVEL_3_QTY, DISC_B_LEVEL_4_QTY, DISC_B_LEVEL_5_QTY, DISC_B_LEVEL_6_QTY, DISC_B_LEVEL_7_QTY, DISC_B_LEVEL_8_QTY, DISC_B_LEVEL_9_QTY, DISC_B_LEVEL_10_QTY, DISC_B_LEVEL_1_RATE, DISC_B_LEVEL_2_RATE, DISC_B_LEVEL_3_RATE, DISC_B_LEVEL_4_RATE, DISC_B_LEVEL_5_RATE, DISC_B_LEVEL_6_RATE, DISC_B_LEVEL_7_RATE, DISC_B_LEVEL_8_RATE, DISC_B_LEVEL_9_RATE, DISC_B_LEVEL_10_RATE, DISC_C_LEVEL_1_QTY, DISC_C_LEVEL_2_QTY, DISC_C_LEVEL_3_QTY, DISC_C_LEVEL_4_QTY, DISC_C_LEVEL_5_QTY, DISC_C_LEVEL_6_QTY, DISC_C_LEVEL_7_QTY, DISC_C_LEVEL_8_QTY, DISC_C_LEVEL_9_QTY, DISC_C_LEVEL_10_QTY, DISC_C_LEVEL_1_RATE, DISC_C_LEVEL_2_RATE, DISC_C_LEVEL_3_RATE, DISC_C_LEVEL_4_RATE, DISC_C_LEVEL_5_RATE, DISC_C_LEVEL_6_RATE, DISC_C_LEVEL_7_RATE, DISC_C_LEVEL_8_RATE, DISC_C_LEVEL_9_RATE, DISC_C_LEVEL_10_RATE, DISC_D_LEVEL_1_QTY, DISC_D_LEVEL_2_QTY, DISC_D_LEVEL_3_QTY, DISC_D_LEVEL_4_QTY, DISC_D_LEVEL_5_QTY, DISC_D_LEVEL_6_QTY, DISC_D_LEVEL_7_QTY, DISC_D_LEVEL_8_QTY, DISC_D_LEVEL_9_QTY, DISC_D_LEVEL_10_QTY, DISC_D_LEVEL_1_RATE, DISC_D_LEVEL_2_RATE, DISC_D_LEVEL_3_RATE, DISC_D_LEVEL_4_RATE, DISC_D_LEVEL_5_RATE, DISC_D_LEVEL_6_RATE, DISC_D_LEVEL_7_RATE, DISC_D_LEVEL_8_RATE, DISC_D_LEVEL_9_RATE, DISC_D_LEVEL_10_RATE, DISC_E_LEVEL_1_QTY, DISC_E_LEVEL_2_QTY, DISC_E_LEVEL_3_QTY, DISC_E_LEVEL_4_QTY, DISC_E_LEVEL_5_QTY, DISC_E_LEVEL_6_QTY, DISC_E_LEVEL_7_QTY, DISC_E_LEVEL_8_QTY, DISC_E_LEVEL_9_QTY, DISC_E_LEVEL_10_QTY, DISC_E_LEVEL_1_RATE, DISC_E_LEVEL_2_RATE, DISC_E_LEVEL_3_RATE, DISC_E_LEVEL_4_RATE, DISC_E_LEVEL_5_RATE, DISC_E_LEVEL_6_RATE, DISC_E_LEVEL_7_RATE, DISC_E_LEVEL_8_RATE, DISC_E_LEVEL_9_RATE, DISC_E_LEVEL_10_RATE, PURCHASE_NOMINAL_CODE, INACTIVE_FLAG, COUNTRY_CODE_OF_ORIGIN, RECORD_CREATE_DATE, RECORD_MODIFY_DATE, RECORD_DELETED, RECORD_GUID)";
+	
+		$batchSize = 100;
+		$values = [];
+	
+		echo "Inserting $rowCount rows into _stock<br />";
+	
+		foreach ($csvRows as $data) {
+			$str = '';
+			foreach ($data as $item) {
+				if ($item !== '' && $item !== null) {
+					$str .= "'" . addslashes($item) . "', ";
+				} else {
+					$str .= "0, ";
+				}
+			}
+			$values[] = '(' . substr($str, 0, -2) . ')';
+	
+			if (count($values) >= $batchSize) {
+				$this->db->execute("INSERT INTO perch3_natureslaboratory_stock $columns VALUES " . implode(',', $values));
+				$values = [];
+			}
+		}
+	
+		// insert the final partial batch
+		if ($values) {
+			$sql = "INSERT INTO perch3_natureslaboratory_stock $columns VALUES " . implode(',', $values);
+			$result = $this->db->execute($sql);
+			
+			if ($result === false || $result === 0) {
+				// dump the statement once so you can run it in phpMyAdmin and see the real error
+				file_put_contents('../sagedata/failed_batch.sql', $sql);
+				echo "Batch failed - SQL written to failed_batch.sql<br />";
+				return;
+			}
+		}
+	
+		echo "Done!<br />";
+	}
+	
+	public function importStock_2(){
 		
 		$fp = file('../sagedata/perchstock.csv');
 		
 		$filename = '../sagedata/perchstock.csv';
 		$rowCount = 0;
+		
+		echo 'Importing stock...';
 		
 		// Open the file for reading
 		$file = fopen($filename, 'r');
@@ -54,38 +163,36 @@ class Natures_Laboratory_Shopifys extends PerchAPI_Factory
 		    // Handle the case where the file couldn't be opened
 		    //echo "Error opening file: $filename<br />";
 		}
-		
-		if($rowCount>3000){
 
 			$sql = 'SELECT * FROM perch3_natureslaboratory_stock';
 			$data = $this->db->get_rows($sql);
 			$rows = count($data);
-			if($rows>3000){
 
-				//echo "More than 4000 rows in _stock<br />Truncating _stock_prev<br />";
+
+				echo "More than 4000 rows in _stock<br />Truncating _stock_prev<br />";
 				
 				$sql = 'TRUNCATE TABLE perch3_natureslaboratory_stock_prev';
 				$this->db->execute($sql);
 				
-				//echo "Inserting * from _stock into _stock_prev<br />";
+				echo "Inserting * from _stock into _stock_prev<br />";
 				
 				$sql = 'INSERT INTO perch3_natureslaboratory_stock_prev SELECT * FROM perch3_natureslaboratory_stock';
 				$this->db->execute($sql);
 				
-				//echo "Checking rows in _stock_prev<br />";
+				echo "Checking rows in _stock_prev<br />";
 				
 				$sql = 'SELECT * FROM perch3_natureslaboratory_stock_prev';
 				$data = $this->db->get_rows($sql);
 				$rows = count($data);
 				
-				if($rows>3000){
+				if($rows>=0){
 				
-					//echo "More than 4000 rows in _stock_prev<br />Truncating _stock<br />";
+					echo "More than 4000 rows in _stock_prev<br />Truncating _stock<br />";
 				
 					$sql = 'TRUNCATE TABLE perch3_natureslaboratory_stock';
 					$this->db->execute($sql);
 					
-					//echo "Reading .csv file into _stock<br />";
+					echo "Reading .csv file into _stock<br />";
 					
 					$csvFile = file('../sagedata/perchstock.csv');
 					$i = 0;
@@ -112,17 +219,12 @@ class Natures_Laboratory_Shopifys extends PerchAPI_Factory
 						}
 						$i++;
 					}
-					//echo "Done!<br />";
+					echo "Done!<br />";
 				}else{
-					//echo '.csv file is empty #1<br />';
+					echo '.csv file is empty #1<br />';
 				}
-			
-			}
-		
-		}else{
-			//echo '.csv file is empty #2';
-			mail('jack@hellotechnology.co.uk','Stock Import Failed', 'HA Stock import failed');
-		}
+
+
 		
 		// UPDATE SHOPIFY STOCK LEVELS ON HA
 		$sql = "SELECT perch3_natureslaboratory_stock.STOCK_CODE AS STOCKCODE, perch3_natureslaboratory_stock.QTY_IN_STOCK AS NEWSTOCK, perch3_natureslaboratory_stock_prev.QTY_IN_STOCK AS OLDSTOCK FROM perch3_natureslaboratory_stock, perch3_natureslaboratory_stock_prev WHERE (perch3_natureslaboratory_stock.STOCK_CODE = perch3_natureslaboratory_stock_prev.STOCK_CODE) AND perch3_natureslaboratory_stock.QTY_IN_STOCK < perch3_natureslaboratory_stock_prev.QTY_IN_STOCK AND perch3_natureslaboratory_stock.STOCK_CAT=2 AND perch3_natureslaboratory_stock.WEB_PUBLISH=1 ORDER BY perch3_natureslaboratory_stock.STOCK_CODE ASC;";

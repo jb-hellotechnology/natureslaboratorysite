@@ -38,6 +38,18 @@
 // 	echo $Smartbar->render();
 
     echo $HTML->main_panel_start();
+	
+	if($message){
+		echo $message;
+	}
+	
+	echo $Form->form_start();
+	
+	echo $Form->file_field("csv","Upload Inventory CSV",'');
+		
+	echo $Form->submit_field('btnSubmit', 'Upload CSV', $API->app_path());
+	
+	echo $Form->form_end();
     
     $filename = '../../../../../sagedata/perchstock.csv';
 

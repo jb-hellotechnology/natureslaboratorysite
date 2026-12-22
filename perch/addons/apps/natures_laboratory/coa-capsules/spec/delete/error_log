@@ -1,0 +1,5 @@
+[24-Nov-2021 11:15:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function delete() on boolean in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/delete/index.pre.php:15
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/delete/index.php(33): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/delete/index.pre.php on line 15

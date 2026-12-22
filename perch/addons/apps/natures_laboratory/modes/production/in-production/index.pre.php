@@ -21,7 +21,7 @@ error_reporting(E_ALL);
 	    if($Form->submitted()) {
 	    
 	        //FOR ITEMS PROGRAMMATICALLY ADDED TO FORM
-	        $postvars = array('sku', 'date_day', 'date_month', 'date_year', 'datePressed_day', 'datePressed_month', 'datePressed_year', 'dateSageUpdated_day', 'dateSageUpdated_month', 'dateSageUpdated_year', 'sageUpdatedBy', 'barrel', 'status', 'specification', 'packaging', 'labelling', 'units');	   
+	        $postvars = array('sku', 'date_day', 'date_month', 'date_year', 'datePressed_day', 'datePressed_month', 'datePressed_year', 'dateSageUpdated_day', 'dateSageUpdated_month', 'dateSageUpdated_year', 'sageUpdatedBy', 'producedBy', 'barrel', 'barrel2', 'barrel3', 'barrel4', 'barrel5', 'status', 'specification', 'packaging', 'labelling', 'units');	   
 	    	$data = $Form->receive($postvars);     
 	
 			$data['date'] = "$data[date_year]-$data[date_month]-$data[date_day]";

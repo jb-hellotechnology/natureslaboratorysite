@@ -1,0 +1,18 @@
+[14-Jun-2021 16:06:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on boolean in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/edit/index.pre.php:17
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa/edit/index.php(35): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/goods-in/edit/index.pre.php on line 17
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined offset: 1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 27
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: dateIn_year in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 29
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: dateIn_month in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 29
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: dateIn_day in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 29
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: noBBE in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 34
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: bbe_year in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 37
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: bbe_month in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 37
+[15-Jun-2021 11:24:34 UTC] PHP Notice:  Undefined index: bbe_day in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 37
+[15-Jun-2021 11:24:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function update() on array in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php:45
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa/edit/index.php(33): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa/edit/index.pre.php on line 45

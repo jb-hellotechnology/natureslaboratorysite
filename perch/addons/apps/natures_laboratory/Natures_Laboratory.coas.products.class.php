@@ -1,7 +1,11 @@
 <?php
 
+require_once __DIR__.'/Natures_Laboratory.coa.search.php';
+
 class Natures_Laboratory_COA_Products extends PerchAPI_Factory
 {
+    use Natures_Laboratory_COA_Search;
+
     protected $table     = 'natures_laboratory_coa_products';
 	protected $pk        = 'natures_laboratory_coa_productID';
 	protected $singular_classname = 'Natures_Laboratory_COA_Product';
@@ -11,21 +15,11 @@ class Natures_Laboratory_COA_Products extends PerchAPI_Factory
 	public $static_fields = array('natures_laboratory_coa_productID','spec','dateEntered','ourBatch','countryOfOrigin','colour','odour','taste','natures_laboratory_coa_productDynamicFields');	
 	
 	public function getCOAs($q){
-		
-		$today = date('Y-m-d');
-		$date = strtotime($today.' -1 year');
-		$date = date('Y-m-d', $date);
-		
-		if($q){
-			$sql = 'SELECT perch3_natures_laboratory_coa_products.*, perch3_natureslaboratory_stock.* FROM perch3_natures_laboratory_coa_products, perch3_natureslaboratory_stock WHERE perch3_natures_laboratory_coa_products.dateEntered>="'.$date.'" AND (perch3_natures_laboratory_coa_products.spec="'.$q.'" OR perch3_natures_laboratory_coa_products.ourBatch="'.$q.'" OR perch3_natureslaboratory_stock.DESCRIPTION LIKE "%'.$q.'%") AND perch3_natureslaboratory_stock.STOCK_CODE=perch3_natures_laboratory_coa_products.spec ORDER BY perch3_natures_laboratory_coa_products.natures_laboratory_coa_productID DESC';
-		}else{
-			$sql = 'SELECT * FROM perch3_natures_laboratory_coa_products WHERE dateEntered>="'.$date.'" ORDER BY natures_laboratory_coa_productID DESC LIMIT 20';
-		}
-		$data = $this->db->get_rows($sql);
-		return $data;
-		
+
+		return $this->searchCOAs($q, 'perch3_natures_laboratory_coa_products', 'spec', 'perch3_natures_laboratory_coa_products_spec', false);
+
 	}
-	
+
 	public function updateCOAs(){
 		$sql = 'SELECT * FROM perch3_natures_laboratory_coa_products WHERE dateEntered>="'.$date.'" ORDER BY natures_laboratory_coa_productID DESC';
 		$data = $this->db->get_rows($sql);

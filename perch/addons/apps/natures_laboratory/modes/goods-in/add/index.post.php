@@ -74,6 +74,7 @@
 		$units[] = array('label'=>"L", 'value'=>'L');
 		$units[] = array('label'=>"ML", 'value'=>'ML');
 		$units[] = array('label'=>"1000 CAPSULES", 'value'=>'1000 CAPSULES');
+		$units[] = array('label'=>"Units", 'value'=>'Units');
 		echo $Form->select_field('unit','Unit',$units,'');
 		
 		echo $Form->text_field("bags","Bags",'');

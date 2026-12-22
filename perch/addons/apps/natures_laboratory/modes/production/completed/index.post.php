@@ -1,4 +1,6 @@
  <?php
+    require_once __DIR__.'/../../../Natures_Laboratory.users.php';
+
     echo $HTML->side_panel_start();
     
     echo $HTML->side_panel_end();
@@ -253,7 +255,7 @@
 					</tr>
 					<tr>
 						<td><strong>Batch Number Allocated</strong></td>
-						<td>'.$process['batchAllocated'].'</td>
+						<td>'.$process['batchPrefix'].$process['finishedBatch'].'</td>
 					</tr>
 				</tbody>
 			</table>';
@@ -264,19 +266,10 @@
 		
 		echo $Form->form_start();
 		
-		$names[] = array('label'=>'Please Select', 'value'=>'');
-		$names[] = array('label'=>'Alan', 'value'=>'Alan');
-		$names[] = array('label'=>'Andy', 'value'=>'Andy');
-		$names[] = array('label'=>'Ash', 'value'=>'Ash');
-		$names[] = array('label'=>'Bhagyashree', 'value'=>'Bhagyashree');
-		$names[] = array('label'=>'Chris', 'value'=>'Chris');
-		$names[] = array('label'=>'Sean', 'value'=>'Sean');
-		$names[] = array('label'=>'Shankar', 'value'=>'Shankar');
-		$names[] = array('label'=>'Tom', 'value'=>'Tom');
 		
-		echo $Form->select_field("labelCheck","Labels Checked By",$names,$process['labelCheck']);
-		echo $Form->select_field("qcCheck","QC Check By",$names,$process['qcCheck']);
-		echo $Form->select_field("addedToSageBy","Added to Sage By",$names,$process['addedToSageBy']);
+		echo $Form->select_field("labelCheck","Labels Checked By",natlab_user_options($process['labelCheck']),$process['labelCheck']);
+		echo $Form->select_field("qcCheck","QC Check By",natlab_user_options($process['qcCheck']),$process['qcCheck']);
+		echo $Form->select_field("addedToSageBy","Added to Sage By",natlab_user_options($process['addedToSageBy']),$process['addedToSageBy']);
 		echo $Form->date_field("dateAddedToSage","Date Added to Sage",$process['dateAddedToSage']);
 		
 	    echo $Form->submit_field('btnSubmit', 'Update', $API->app_path());
@@ -321,29 +314,13 @@
                 <td><?php echo $Production['units']; ?></td>
                 <td><?php echo $startDate; ?></td>
                 <td><?php echo $endDate; ?></td>
-                <td><?php echo $Production['finishedBatch']; ?></td>
+                <td><?php echo $Production['batchPrefix'].$Production['finishedBatch']; ?></td>
                 <td>
-	                <span
-	                <?php 
-		                if($Production['qcCheck']==''){
-		                	echo " class='notification notification-warning'";
-		                }elseif($Production['qcCheck']=='Shankar' OR $Production['qcCheck']=='Bhagyashree'){
-			                echo " class='notification notification-success'";
-			            }elseif($Goods['qa']=='TRUE'){
-				            echo " class='notification notification-success'";
-				        }else{
-					        echo " class='notification notification-warning'";
-					    }
-				        ?>
-				    >
-	                	<?php 
-		                	if($Production['qcCheck']=='Shankar'){
-			                	echo 'COMPLETE';
-			                }else{
-				                echo 'INCOMPLETE';
-				            } 
-				        ?>
-	                </span>
+	                <?php if($Production['qcCheck']<>''){ ?>
+		                <span class='notification notification-success'>COMPLETE</span>
+	                <?php }else{ ?>
+		                <span class='notification notification-warning'>INCOMPLETE</span>
+	                <?php } ?>
 	            </td>
                 <td><a class="button button-small action-info" href="<?php echo $HTML->encode($API->app_path()); ?>/production/completed/?id=<?php echo $HTML->encode(urlencode($Production['natures_laboratory_productionID'])); ?>"><?php echo 'View'; ?></a></td>
 			</tr>

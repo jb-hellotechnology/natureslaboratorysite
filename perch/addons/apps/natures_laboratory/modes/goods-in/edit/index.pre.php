@@ -20,16 +20,31 @@
     $details = $Goods->to_array();
     $country = $NaturesLaboratoryCOACountries->all();
 
+    // "Print Labels" button
+    if(isset($_GET['print'])){
+	    require_once __DIR__.'/../../../Natures_Laboratory.goodsin.labels.php';
+	    $pdf = natlab_goodsin_labels_pdf($NaturesLaboratoryGoodsIn, array($details['ourBatch']));
+	    if($pdf){
+		    if(ob_get_length()) ob_clean();
+		    $pdf->Output('D', 'labels-'.$details['ourBatch'].'.pdf');
+		    exit;
+	    }
+	    $message = $HTML->failure_message('There are no labels to print for this batch.');
+    }
+
     if($Form->submitted()) {
     
         //FOR ITEMS PROGRAMMATICALLY ADDED TO FORM
-        $postvars = array('staff','productCode','dateIn_day','dateIn_month','dateIn_year','supplier','qty','unit','bags','bagsList','suppliersBatch','bbe_day','bbe_month','bbe_year','noBBE','noCOA','qa','notes');	   
+        $postvars = array('staff','productCode','dateIn_day','dateIn_month','dateIn_year','supplier','qty','unit','bags','bagsList','suppliersBatch','bbe_day','bbe_month','bbe_year','noBBE','noCOA','qa','notes','countryOfOrigin');	   
     	$data = $Form->receive($postvars);  
     	
     	
-    	$product = explode(" | ", $data['productCode']);
-    	$data['productCode'] = $product[0];
-    	$data['productDescription'] = $product[1];   
+    	// Keep the saved product name unless the product has changed or the name is missing.
+    	if($data['productCode']==$details['productCode'] && $details['productDescription']<>''){
+	    	$data['productDescription'] = $details['productDescription'];
+    	}else{
+	    	$data['productDescription'] = (string)$NaturesLaboratoryGoodsIn->getDescription($data['productCode']);
+    	}
     	
     	$data['dateIn'] = "$data[dateIn_year]-$data[dateIn_month]-$data[dateIn_day]";
     	unset($data['dateIn_year']);

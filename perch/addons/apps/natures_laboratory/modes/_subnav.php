@@ -9,25 +9,25 @@
             ],
             'label'=> 'Dashboard'
         ],
-        [
-            'page' => [
-            	'natures_laboratory/staff',
-            	'natures_laboratory/staff/add',
-            	'natures_laboratory/staff/edit',
-            	'natures_laboratory/staff/delete',
-            	'natures_laboratory/staff/hours',
-            	'natures_laboratory/staff/holidays',
-            	'natures_laboratory/staff/holidays/add',
-            	'natures_laboratory/staff/holidays/delete',
-            	'natures_laboratory/staff/bank-holidays',
-            	'natures_laboratory/staff/early-finishes',
-            	'natures_laboratory/staff/sick-days',
-            	'natures_laboratory/staff/sick-days/delete',
-            	'natures_laboratory/staff/compassionate-leave',
-            	'natures_laboratory/staff/compassionate-leave/delete',
-            ],
-            'label'=> 'Staff'
-        ],
+        // [
+        //     'page' => [
+        //     	'natures_laboratory/staff',
+        //     	'natures_laboratory/staff/add',
+        //     	'natures_laboratory/staff/edit',
+        //     	'natures_laboratory/staff/delete',
+        //     	'natures_laboratory/staff/hours',
+        //     	'natures_laboratory/staff/holidays',
+        //     	'natures_laboratory/staff/holidays/add',
+        //     	'natures_laboratory/staff/holidays/delete',
+        //     	'natures_laboratory/staff/bank-holidays',
+        //     	'natures_laboratory/staff/early-finishes',
+        //     	'natures_laboratory/staff/sick-days',
+        //     	'natures_laboratory/staff/sick-days/delete',
+        //     	'natures_laboratory/staff/compassionate-leave',
+        //     	'natures_laboratory/staff/compassionate-leave/delete',
+        //     ],
+        //     'label'=> 'Staff'
+        // ],
         [
             'page' => [
             	'natures_laboratory/goods-in',
@@ -170,15 +170,15 @@
             ],
             'label'=> 'Non Conformance'
         ],
-        [
-            'page' => [
-            	'natures_laboratory/tasks',
-            	'natures_laboratory/tasks/add',
-            	'natures_laboratory/tasks/edit',
-            	'natures_laboratory/tasks/delete',
-            ],
-            'label'=> 'Tasks'
-        ],
+        // [
+        //     'page' => [
+        //     	'natures_laboratory/tasks',
+        //     	'natures_laboratory/tasks/add',
+        //     	'natures_laboratory/tasks/edit',
+        //     	'natures_laboratory/tasks/delete',
+        //     ],
+        //     'label'=> 'Tasks'
+        // ],
 /*
         [
             'page' => 'natures_laboratory/orders',

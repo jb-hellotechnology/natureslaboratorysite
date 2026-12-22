@@ -24,9 +24,11 @@
 				<div>
 					<p>Follow Us</p>
 					<ul>
-						<li><a href="https://www.facebook.com/natureslaboratoryltd"><i class="fab fa-facebook fa-2xl"></i></a></li>
-						<li><a href="https://www.instagram.com/natureslaboratoryuk/"><i class="fab fa-instagram fa-2xl"></i></a></li>
-						<li><a href="https://www.linkedin.com/company/natures-laboratory/"><i class="fab fa-linkedin fa-2xl"></i></a></li>
+<!--
+						<li><a href="#"><i class="fab fa-facebook"></i></a></li>
+						<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+-->
+						<li><a href="https://www.linkedin.com/company/natures-laboratory/"><i class="fab fa-linkedin"></i></a></li>
 					</ul>
 				</div>
 				<div class="social">
@@ -58,7 +60,7 @@
 				<li><a href="https://ecologi.com/natureslaboratory?r=61af6aa4f9550a84cf8be3d8" target="_blank" rel="noopener noreferrer" title="View our Ecologi profile"><img alt="We offset our carbon footprint via Ecologi" src="https://api.ecologi.com/badges/cpw/61af6aa4f9550a84cf8be3d8?black=true&landscape=true" /></a></li>
 				<li><img src="/assets/images/living-wage.png" alt="Living Wage Employer" /></li>
 				<li><img src="/assets/images/euorg.png" alt="Organic Supplier" /></li>
-				<li><img src="/assets/images/cqs.png" alt="ISO2009:2015 Accredited" /></li>
+				<li><img src="/assets/images/bsi.jpg" alt="ISO2009:2015 Accredited" /></li>
 				<li><img src="/assets/images/herbmark.svg" alt="HerbMark Accredited" /></li>
 			</ul>
 		</div>

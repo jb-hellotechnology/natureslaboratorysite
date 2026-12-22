@@ -53,6 +53,10 @@
 		foreach($stock as $Stock){
 			$stockList[] = array('label'=>$Stock['STOCK_CODE']." | ".$Stock['DESCRIPTION'], 'value'=>$Stock['STOCK_CODE']);
 		}
+		// Keep a code that has since left the stock list, so saving doesn't blank it.
+		if($details['productCode'] && !in_array($details['productCode'], array_column($stockList, 'value'))){
+			$stockList[] = array('label'=>$details['productCode']." | ".$details['productDescription'], 'value'=>$details['productCode']);
+		}
 		echo $Form->select_field("productCode","Product Code",$stockList,$details['productCode']);
 		
 		echo $Form->date_field("dateIn","Date In",$details['dateIn']);
@@ -67,6 +71,9 @@
 		foreach($country as $Country){
 			$countryList[] = array('label'=>$Country->country(), 'value'=>$Country->country());
 		}
+		if($details['countryOfOrigin'] && !in_array($details['countryOfOrigin'], array_column($countryList, 'value'))){
+			$countryList[] = array('label'=>$details['countryOfOrigin'], 'value'=>$details['countryOfOrigin']);
+		}
 		echo $Form->select_field("countryOfOrigin","Country Of Origin",$countryList,$details['countryOfOrigin']);
 		
 		echo $Form->text_field("qty","Quantity",$details['qty']);
@@ -76,7 +83,8 @@
 		$units[] = array('label'=>"L", 'value'=>'L');
 		$units[] = array('label'=>"ML", 'value'=>'ML');
 		$units[] = array('label'=>"1000 CAPSULES", 'value'=>'1000 CAPSULES');
-		echo $Form->select_field('unit','Unit',$units,$details['units']);
+		$units[] = array('label'=>"Units", 'value'=>'Units');
+		echo $Form->select_field('unit','Unit',$units,$details['unit']);
 		
 		echo $Form->text_field("bags","Bags",$details['bags']);
 		

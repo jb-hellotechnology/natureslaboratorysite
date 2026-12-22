@@ -1,4 +1,6 @@
  <?php
+    require_once __DIR__.'/../../../Natures_Laboratory.users.php';
+
     echo $HTML->side_panel_start();
     
     echo $HTML->side_panel_end();
@@ -73,16 +75,7 @@
 	        echo $Form->date_field("datePressed","Date Due To Press",$scheduled['datePressed']);
 	        echo $Form->date_field("dateSageUpdated","Date Sage Updated",$scheduled['dateSageUpdated']);
 	        
-	        $names[] = array('label'=>'Please Select', 'value'=>'');
-			$names[] = array('label'=>'Alan', 'value'=>'Alan');
-			$names[] = array('label'=>'Andy', 'value'=>'Andy');
-			$names[] = array('label'=>'Ash', 'value'=>'Ash');
-			$names[] = array('label'=>'Bhagyashree', 'value'=>'Bhagyashree');
-			$names[] = array('label'=>'Chris', 'value'=>'Chris');
-			$names[] = array('label'=>'Sean', 'value'=>'Sean');
-			$names[] = array('label'=>'Shankar', 'value'=>'Shankar');
-			$names[] = array('label'=>'Tom', 'value'=>'Tom');
-			echo $Form->select_field("sageUpdatedBy","Sage Updated By",$names,$scheduled['sageUpdatedBy']);
+			echo $Form->select_field("sageUpdatedBy","Sage Updated By",natlab_user_options($scheduled['sageUpdatedBy']),$scheduled['sageUpdatedBy']);
 	        
 	        $alphas[] = array('label'=>'Please Select', 'value'=>'');
 			$alphas[] = array('label'=>'A', 'value'=>'A');
@@ -127,7 +120,7 @@
 			echo $Form->select_field("barrel4","Barrel #4",$alphas,$scheduled['barrel4']);
 			echo $Form->select_field("barrel5","Barrel #5",$alphas,$scheduled['barrel5']);
 			
-			echo $Form->select_field("producedBy","Produced By",$names,$scheduled['producedBy']);
+			echo $Form->select_field("producedBy","Produced By",natlab_user_options($scheduled['producedBy']),$scheduled['producedBy']);
 			
 			echo '<br /><p>Ingredients</p>
 			
@@ -152,26 +145,30 @@
 				}
 				
 				$iBatches = $NaturesLaboratoryProduction->getBatches($iQty['STOCK_CODE']);
-				$b = false;
-				
-				$batches = array();
-				
-				if($iBatches){
-					$batches[] = array('label'=>'Please Select', 'value'=>'');
-				}
-				
-				foreach($iBatches as $batch){
-					$batches[] = array('label'=>$batch['ourBatch'], 'value'=>$batch['ourBatch']);
-					$b = true;
-				}
-				
-				if($iQty){
+			$b = false;
+			
+			$batches = array(array('label'=>'Please Select', 'value'=>''));
+			
+			foreach($iBatches as $batch){
+				$label = $batch['ourBatch'].(!empty($batch['made']) ? ' (made)' : '');
+				$batches[] = array('label'=>$label, 'value'=>$batch['ourBatch']);
+				$b = true;
+			}
+			
+			if($iQty){
 					$batchData = $NaturesLaboratoryProduction->getBatchData($_GET['id'],$iQty['STOCK_CODE']);
 					echo '<tr>
 							<td>'.$i.'</td>
 							<td>'.$iQty['STOCK_CODE'].'</td>
 							<td>'.$required.'</td>
 							<td>'; 
+								// Keep batches already chosen, even if newer ones have pushed them off the list.
+								foreach(array('batchCode','batchCodeAlt') as $key){
+									if(!empty($batchData[$key]) && !in_array($batchData[$key], array_column($batches, 'value'))){
+										$batches[] = array('label'=>$batchData[$key], 'value'=>$batchData[$key]);
+										$b = true;
+									}
+								}
 								if($b){
 									echo $Form->select_field("batch_".$i,"",$batches,$batchData['batchCode']);
 									echo $Form->select_field("batch_alt_".$i,"",$batches,$batchData['batchCodeAlt']);
@@ -228,7 +225,7 @@
 	    $endDate = "$eParts[2]/$eParts[1]/$eParts[0]";
 ?>
             <tr>
-	            <td>P<?php echo str_pad($Production['natures_laboratory_productionID'], 6, '0', STR_PAD_LEFT); ?></td>
+	            <td><?php echo $Production['batchPrefix'].$Production['finishedBatch']; ?></td>
 	            <td><?php echo $Form->radio("download",'download','wpo_'.$Production['natures_laboratory_productionID'],''); ?></td>
 	            <td><?php echo $Form->radio("download",'download','label_'.$Production['natures_laboratory_productionID'],''); ?></td>
 	            <td><?php echo $Production['sku']; ?>

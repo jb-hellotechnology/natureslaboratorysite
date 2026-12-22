@@ -84,11 +84,19 @@ class Natures_Laboratory_Productions extends PerchAPI_Factory
 	}
 	
 	
+	// Batches an ingredient can be drawn from: the latest goods in, plus the
+	// latest batches we have made of it ourselves (flagged "made").
 	public function getBatches($productCode){
 		
-		$sql = 'SELECT * FROM perch3_natures_laboratory_goods_in WHERE productCode="'.$productCode.'" ORDER BY dateIn DESC LIMIT 5';
-		$data = $this->db->get_rows($sql);
-		return $data;
+		$code = $this->db->pdb((string)$productCode);
+		
+		$sql = 'SELECT ourBatch FROM perch3_natures_laboratory_goods_in WHERE productCode='.$code.' ORDER BY dateIn DESC LIMIT 5';
+		$goods = $this->db->get_rows($sql);
+		
+		$sql = 'SELECT CONCAT(IFNULL(batchPrefix,""), finishedBatch) AS ourBatch, 1 AS made FROM perch3_natures_laboratory_production WHERE sku='.$code.' AND status="completed" AND finishedBatch<>"" ORDER BY natures_laboratory_productionID DESC LIMIT 5';
+		$made = $this->db->get_rows($sql);
+		
+		return array_merge($goods ? $goods : array(), $made ? $made : array());
 		
 	}
 	
@@ -112,9 +120,20 @@ class Natures_Laboratory_Productions extends PerchAPI_Factory
 	
 	public function getBatchBBE($batchCode){
 		
-		$sql = 'SELECT bbe FROM perch3_natures_laboratory_goods_in WHERE ourBatch="'.$batchCode.'"';
-		$data = $this->db->get_row($sql);
-		return $data;
+		if((string)$batchCode==='') return array('bbe'=>'');
+		
+		$code = $this->db->pdb((string)$batchCode);
+		$goods = 'SELECT bbe FROM perch3_natures_laboratory_goods_in WHERE ourBatch='.$code;
+		$made = 'SELECT bbe FROM perch3_natures_laboratory_production WHERE CONCAT(IFNULL(batchPrefix,""), finishedBatch)='.$code;
+		
+		// Goods in batch numbers are all digits. Check our own first for anything else,
+		// so a prefixed batch is never compared against a number.
+		foreach(ctype_digit((string)$batchCode) ? array($goods, $made) : array($made, $goods) as $sql){
+			$data = $this->db->get_row($sql);
+			if($data) return $data;
+		}
+		
+		return array('bbe'=>'');
 		
 	}
 	

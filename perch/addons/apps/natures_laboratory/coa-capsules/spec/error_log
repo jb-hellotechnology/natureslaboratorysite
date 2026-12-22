@@ -1,0 +1,244 @@
+[24-Nov-2021 11:37:05 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 11:37:09 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 11:40:47 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 11:42:06 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 11:55:38 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 12:24:57 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 13:47:27 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 13:55:42 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 14:55:42 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[24-Nov-2021 15:57:54 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[25-Nov-2021 08:22:18 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 15:51:36 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 15:52:38 UTC] PHP Notice:  Undefined index: spec in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 16
+[30-Nov-2021 15:52:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on boolean in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php:19
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/index.php(37): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 19
+[30-Nov-2021 15:52:44 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:00:36 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:01:14 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:02:23 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:04:06 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:04:09 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:05:43 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:08:16 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:12:33 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[30-Nov-2021 16:27:12 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.post.php on line 55
+[02-Dec-2021 10:38:04 UTC] PHP Notice:  Undefined index: spec in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 16
+[02-Dec-2021 10:38:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on boolean in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php:19
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/index.php(37): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 19
+[02-Dec-2021 10:38:11 UTC] PHP Notice:  Undefined index: spec in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 16
+[02-Dec-2021 10:38:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on boolean in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php:19
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/index.php(37): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 19
+[11-May-2022 09:24:18 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[11-May-2022 09:24:18 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:24:18 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:24:18 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:24:18 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:37:30 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-May-2022 09:38:36 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[11-Jan-2023 16:58:54 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[11-Jan-2023 16:58:54 UTC] PHP Notice:  Undefined index: components in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 258
+[11-Jan-2023 16:58:54 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 258
+[11-Jan-2023 16:58:54 UTC] PHP Notice:  Undefined offset: 1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 207
+[11-Jan-2023 16:58:54 UTC] PHP Notice:  Undefined offset: 2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 208
+[11-Jan-2023 16:58:54 UTC] PHP Notice:  Undefined offset: 3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 209
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:53:54 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: botanicalSource in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:58:38 UTC] PHP Notice:  Undefined index: plantPart in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 259
+[12-Jan-2023 11:59:00 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 11:59:00 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[12-Jan-2023 12:05:41 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:05:41 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 248
+[12-Jan-2023 12:06:50 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:06:50 UTC] PHP Notice:  Undefined index: capsuleWeight in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 247
+[12-Jan-2023 12:06:50 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 249
+[12-Jan-2023 12:08:01 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:08:01 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 249
+[12-Jan-2023 12:08:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:08:49 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 249
+[12-Jan-2023 12:10:10 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:10:10 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 249
+[12-Jan-2023 12:11:01 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:11:01 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[12-Jan-2023 12:16:01 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:16:01 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[12-Jan-2023 12:33:08 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 235
+[12-Jan-2023 12:33:08 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 251
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:35:22 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Undefined index: spec in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 243
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 251
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Undefined index: spec in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 243
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 251
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:40:48 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 264
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Undefined index: odour in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[12-Jan-2023 12:44:17 UTC] PHP Notice:  Trying to access array offset on value of type bool in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[05-Apr-2024 13:18:46 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 08:58:51 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 09:00:29 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 09:13:26 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 10:19:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[08-Apr-2024 10:19:46 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 10:28:11 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[08-Apr-2024 10:28:11 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[08-Apr-2024 10:38:40 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[08-Apr-2024 10:38:40 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[15-Apr-2024 15:30:03 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[10-May-2024 09:46:49 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 09:46:49 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 10:13:12 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[10-May-2024 10:13:12 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 10:13:12 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 10:13:12 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[10-May-2024 10:13:12 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[15-May-2024 10:23:56 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[15-May-2024 10:52:01 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[15-May-2024 10:52:01 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[15-May-2024 10:52:01 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[15-May-2024 10:52:01 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[15-May-2024 10:52:01 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[15-May-2024 15:29:17 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-May-2024 09:47:20 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-May-2024 09:55:05 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-May-2024 09:55:05 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-May-2024 09:55:05 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-May-2024 09:59:59 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-May-2024 10:14:34 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[20-May-2024 12:51:22 UTC] PHP Warning:  Trying to access array offset on null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[20-May-2024 12:51:22 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[22-May-2024 10:45:50 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[11-Jun-2024 14:02:49 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  Undefined array key "components" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  Undefined array key 1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 208
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  Undefined array key 2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 209
+[17-Jul-2024 08:43:16 UTC] PHP Warning:  Undefined array key 3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 210
+[17-Jul-2024 08:44:22 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:44:41 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:44:41 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:44:41 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:44:58 UTC] PHP Warning:  Trying to access array offset on null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[17-Jul-2024 08:44:58 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:44:58 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:44:58 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  Undefined array key "components" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  Undefined array key 1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 208
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  Undefined array key 2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 209
+[17-Jul-2024 08:45:13 UTC] PHP Warning:  Undefined array key 3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 210
+[17-Jul-2024 08:45:31 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:45:31 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:45:31 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:46:29 UTC] PHP Warning:  Trying to access array offset on null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[17-Jul-2024 08:46:29 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  Undefined array key "components" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 260
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  Undefined array key 1 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 208
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  Undefined array key 2 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 209
+[17-Jul-2024 08:46:47 UTC] PHP Warning:  Undefined array key 3 in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 210
+[17-Jul-2024 08:47:22 UTC] PHP Warning:  Trying to access array offset on null in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 236
+[17-Jul-2024 08:47:22 UTC] PHP Warning:  Undefined array key "odour" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 250
+[17-Jul-2024 08:47:22 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[17-Jul-2024 08:47:22 UTC] PHP Warning:  Trying to access array offset on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 263
+[16-Oct-2024 09:34:13 UTC] PHP Warning:  Undefined array key "spec" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 17
+[16-Oct-2024 09:34:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php:20
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/index.php(39): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 20
+[16-Oct-2024 09:34:20 UTC] PHP Warning:  Undefined array key "spec" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 17
+[16-Oct-2024 09:34:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function to_array() on false in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php:20
+Stack trace:
+#0 /home/natureslab/public_html/perch/addons/apps/natures_laboratory/coa-capsules/spec/index.php(39): include()
+#1 {main}
+  thrown in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/coa-capsules/spec/index.pre.php on line 20

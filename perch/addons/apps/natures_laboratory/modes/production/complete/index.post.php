@@ -1,4 +1,6 @@
  <?php
+    require_once __DIR__.'/../../../Natures_Laboratory.users.php';
+
     echo $HTML->side_panel_start();
     
     echo $HTML->side_panel_end();
@@ -82,16 +84,7 @@
 		
 		echo "<br /><p>Completed By</p>";
 		
-		$names[] = array('label'=>'Please Select', 'value'=>'');
-		$names[] = array('label'=>'Alan', 'value'=>'Alan');
-		$names[] = array('label'=>'Andy', 'value'=>'Andy');
-		$names[] = array('label'=>'Ash', 'value'=>'Ash');
-		$names[] = array('label'=>'Bhagyashree', 'value'=>'Bhagyashree');
-		$names[] = array('label'=>'Chris', 'value'=>'Chris');
-		$names[] = array('label'=>'Sean', 'value'=>'Sean');
-		$names[] = array('label'=>'Shankar', 'value'=>'Shankar');
-		$names[] = array('label'=>'Tom', 'value'=>'Tom');
-		echo $Form->select_field("completedBy","",$names,'');
+		echo $Form->select_field("completedBy","",natlab_user_options(),'');
 		
 		echo $Form->hidden("status",'completed');
 		    

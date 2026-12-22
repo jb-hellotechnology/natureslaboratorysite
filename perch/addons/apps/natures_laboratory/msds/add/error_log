@@ -1,0 +1,48 @@
+[20-Mar-2024 12:27:18 UTC] PHP Notice:  Undefined variable: msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[20-Mar-2024 12:27:18 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[20-Mar-2024 12:27:18 UTC] PHP Notice:  Undefined variable: stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[20-Mar-2024 12:27:18 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[20-Mar-2024 12:27:44 UTC] PHP Notice:  Undefined variable: msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[20-Mar-2024 12:27:44 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[20-Mar-2024 12:27:44 UTC] PHP Notice:  Undefined variable: stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[20-Mar-2024 12:27:44 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $negative_match declared before required parameter $where_clause is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/PerchFactory.class.php on line 1355
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Creation of dynamic property PerchAuthenticatedUser::$result is deprecated in /home/natureslab/public_html/perch/core/lib/PerchAuthenticatedUser.class.php on line 153
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $version declared before required parameter $app_id is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/api/PerchAPI.class.php on line 11
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $version declared before required parameter $Lang is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/api/PerchAPI_HTML.class.php on line 14
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $version declared before required parameter $Lang is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/api/PerchAPI_Form.class.php on line 23
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $label declared before required parameter $options is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/PerchForm.class.php on line 817
+[01-May-2024 15:20:58 UTC] PHP Deprecated:  Optional parameter $version declared before required parameter $Lang is implicitly treated as a required parameter in /home/natureslab/public_html/perch/core/lib/api/PerchAPI_Template.class.php on line 16
+[01-May-2024 15:20:59 UTC] PHP Warning:  Undefined variable $msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[01-May-2024 15:20:59 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[01-May-2024 15:20:59 UTC] PHP Warning:  Undefined variable $stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[01-May-2024 15:20:59 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:06:43 UTC] PHP Warning:  Undefined variable $msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:06:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:06:43 UTC] PHP Warning:  Undefined variable $stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:06:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:07:33 UTC] PHP Warning:  Undefined variable $msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:07:33 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:07:33 UTC] PHP Warning:  Undefined variable $stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:07:33 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:07:42 UTC] PHP Warning:  Undefined array key "STOCK_CODE" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/Natures_Laboratory.msdss.class.php on line 76
+[02-May-2024 08:07:42 UTC] PHP Warning:  Undefined array key "CAS" in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/Natures_Laboratory.msdss.class.php on line 76
+[02-May-2024 08:07:55 UTC] PHP Warning:  Undefined variable $msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:07:55 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:07:55 UTC] PHP Warning:  Undefined variable $stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:07:55 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:39:56 UTC] PHP Warning:  Undefined variable $msdsTemplates in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:39:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 37
+[02-May-2024 08:39:56 UTC] PHP Warning:  Undefined variable $stock in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[02-May-2024 08:39:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.post.php on line 44
+[15-Oct-2024 08:41:21 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[04-Dec-2024 11:30:38 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[20-Feb-2025 15:36:40 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[15-Jan-2026 14:34:58 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[01-Jun-2026 15:14:15 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[02-Jul-2026 09:57:31 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[09-Jul-2026 14:55:56 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[31-Jul-2026 12:55:22 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[11-Aug-2026 10:56:52 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[25-Aug-2026 08:43:35 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27
+[02-Dec-2026 10:33:30 UTC] PHP Warning:  Undefined variable $new_msds in /home/natureslab/public_html/perch/addons/apps/natures_laboratory/modes/msds/add/index.pre.php on line 27

@@ -8,7 +8,7 @@
     ], $CurrentUser);
 ?>
 <div id="dashboard" class="dashboard">
-	<div class="widget" data-app="content">
+	<!-- <div class="widget" data-app="content">
 		<div class="dash-content">
 			<header>Signed In Staff</header>
 			<div class="body">
@@ -64,5 +64,5 @@
 				</form>
 			</footer>
 		</div>
-	</div>
+	</div> -->
 </div>
